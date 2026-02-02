@@ -1,0 +1,328 @@
+*{
+    padding: 0;
+    margin: 0;
+    border: none;
+    outline: none;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+:root{
+    --color-blue-900: oklch(.379 .146 265.522);
+    --color-blue-950: oklch(.282 .091 267.935);
+    --color-gray-100: oklch(.967 .003 264.542);
+    --color-gray-200: oklch(.928 .006 264.531);
+    --color-gray-300: oklch(.872 .01 258.338);
+    --color-gray-400: oklch(.707 .022 261.325);
+    --color-gray-700: oklch(.373 .034 259.733);
+    --color-gray-800: oklch(.278 .033 256.848);
+    --color-gray-900: oklch(.21 .034 264.665);
+    --color-white: #fff;
+}
+body{
+    max-width: 100svw;
+    height:100svh ;
+    font-family: Arial, sans-serif;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+}
+.info_header{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    color: var(--color-gray-700);
+    
+}
+.address,.mail{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}.address i,.mail i{
+    font-size: 2em;
+}
+header button , main button{
+    border: 2px solid var(--color-blue-950);
+    border-radius: 10px;
+    padding: 15px 25px;
+    background-color: var(--color-white);
+    text-transform: uppercase;
+    font-weight: bold;
+    cursor: pointer;
+}
+header button:hover{
+    background-color: var(--color-gray-700);
+    color: var(--color-white);
+}
+main button:hover{
+    background-color: var(--color-gray-900);
+    color: var(--color-white)
+}
+/* main style */
+
+main{
+    background-image: url(./imges/business-bg-BDvfmGRV.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: 50%;
+    height: 70vh;
+}
+.info_main{
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    font-size: 1.7em;
+}
+
+/* four cards to display our expert */
+.our_experts{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(350px,1fr));
+}
+.card1, .card2,.card3,.card4 {
+    padding: 40px 25px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+    flex: 1 1 250px;
+}
+.card1{
+    background-color: var(--color-gray-100);
+}
+.card2{
+    background-color: var(--color-gray-200);
+}
+.card3{
+    background-color: var(--color-gray-300);
+}
+.card4{
+    background-color: var(--color-gray-400);
+}
+
+/* about our campany */
+.about-our{
+    display: flex;
+    padding: 30px;
+    gap: 30px;
+}
+.about-our img{
+    width: 100%;
+    max-width: 500px;
+}
+.about-our div{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+.icons{
+    display: flex;
+    gap: 10px;
+    font-size:1.5em;
+    color: var(--color-blue-950);
+}
+.about-our .company{
+    color: var(--color-gray-700);
+}
+.about-our h2{
+    font-size: 2em;
+}
+.about-our h2::after {
+    content: "";
+    width: 50px;
+    height: 4px;
+    background: var(--color-gray-400);
+    display: block;
+    margin: 12px auto 25px;
+}
+
+/* small section */
+.provid{
+    background-image: url(./imges/blue-bg-xVWGj1H-.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: 50%;
+    color: var(--color-white);
+    padding: 30px;
+    height: 30vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.provid h2{
+    font-size: 1.7em;
+}
+.provid button{
+    border-radius: 10px;
+    padding: 15px 25px;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: var(--color-white);
+    background-color: var(--color-gray-900);
+}
+/* our services */
+.our-services{
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    gap: 10px;
+    font-size: 1,5em;
+    flex-wrap: wrap;
+}
+.our-services h3{
+    font-size: 2em;
+}
+.our-services h3::after {
+    content: "";
+    width: 50px;
+    height: 4px;
+    background: var(--color-gray-300);
+    display: block;
+    margin: 12px auto 25px;
+}
+.learm-more{
+    display: grid;
+    display: flex;
+    justify-content: center;
+    flex-wrap:wrap ;
+        gap: 10px;
+    margin-bottom: 50px;
+}
+.info-card{
+    width: 300px;
+}
+.info-learm-more{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    border-radius: 5px;
+}
+.info-learm-more a::after {
+    content: " >";
+}
+.our-services a{
+    color: var(--color-blue-900);
+}
+.info-card{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 10px;
+    box-shadow: 5px 5px 10px var(--color-gray-300);
+}
+.info-support{
+    color: var(--color-blue-900);
+    border-bottom: 1px solid var(--color-blue-900);
+}
+/* our team */
+.our-team{
+    background-color: var(--color-gray-200);
+}
+.our-team{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 30px;
+    align-items: center;
+    justify-content: center;
+}
+.our-team h2{
+    font-size: 2em;
+}
+.our-team h2::after {
+    content: "";
+    width: 50px;
+    height: 4px;
+    background: var(--color-gray-400);
+    display: block;
+    margin: 12px auto 25px;
+}
+.person{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.person img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+.john,.jane,.mike,.sam{
+    background-color: var(--color-gray-400);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 100px 100px 0px 0px;
+    gap: 5px;
+    position: relative;
+}
+footer{
+    background-color: var(--color-gray-800);
+    color: var(--color-white);
+    padding: 40px;
+}
+footer .info-footer{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.506);
+}
+footer .contact{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.end{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+@media (max-width: 767px){
+    .info_header{
+        display: none;
+    }
+    header{
+        justify-content: center;
+        flex-direction: column;
+        gap: 15px;
+    }
+    .about-our{
+        img{
+            display: none;
+        }
+    }
+    .info-footer{
+        flex-direction: column;
+    }
+}
+@media(min-width:768px )and (max-width:1024px ){
+    header{
+            flex-direction: column;
+            gap: 20px;
+    }
+        .about-our{
+        img{
+            display: none;
+        }
+    }
+}
+
